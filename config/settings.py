@@ -86,3 +86,6 @@ INTERNAL_IPS = ["127.0.0.1"]
 
 LOGIN_REDIRECT_URL = "home"
 LOGOUT_REDIRECT_URL = "home"
+from django.contrib.messages import constants as messages
+MESSAGE_TAGS = {messages.ERROR: "danger"}
+EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
